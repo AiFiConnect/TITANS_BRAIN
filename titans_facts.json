@@ -1,0 +1,15 @@
+{
+  "titans-admin": {
+    "port": 7000,
+    "pm2": "titans-admin"
+  },
+  "titans-portal": {
+    "port": 8080,
+    "pm2": "titans-portal"
+  },
+  "titans-client": {
+    "port": 9000,
+    "pm2": "titans-client"
+  }
+}
+
